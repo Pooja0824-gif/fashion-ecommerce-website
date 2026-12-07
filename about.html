@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | ModaLux</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.4/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <div id="loadingScreen" class="loading-screen">
+    <div class="spinner-border text-dark" role="status"><span class="visually-hidden">Loading...</span></div>
+  </div>
+
+  <nav class="navbar navbar-expand-xl navbar-light sticky-top py-3 px-3 px-lg-5">
+    <div class="container-fluid container-main">
+      <a class="navbar-brand" href="index.html">MODALUX</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarContent">
+        <ul class="navbar-nav ms-auto mb-2 mb-xl-0 align-items-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
+          <li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+          <li class="nav-item"><a class="nav-link" href="wishlist.html"><i class="bi bi-heart"></i> <span id="wishlistCount">0</span></a></li>
+          <li class="nav-item"><a class="nav-link" href="cart.html"><i class="bi bi-bag"></i> <span id="cartCount">0</span></a></li>
+          <li class="nav-item ms-3">
+            <button id="themeToggle" class="btn btn-outline-dark btn-sm"><i class="bi bi-moon-stars-fill"></i></button>
+          </li>
+          <li class="nav-item ms-2"><a class="btn btn-dark btn-sm" href="login.html">Sign In</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="container-main section-gap">
+    <div class="row align-items-center gy-5">
+      <div class="col-lg-6">
+        <span class="text-uppercase text-muted small">Our Story</span>
+        <h1 class="section-title mt-3">Creating premium fashion experiences for modern wardrobes.</h1>
+        <p class="section-subtitle mt-4">ModaLux combines contemporary design, thoughtful craftsmanship, and premium aesthetics to build a polished online store ideal for fashion-forward shoppers.</p>
+        <div class="d-flex gap-3 mt-4 flex-wrap">
+          <a href="shop.html" class="btn btn-dark btn-lg">View Collection</a>
+          <a href="contact.html" class="btn secondary-btn btn-lg">Contact Support</a>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div class="banner-overlay rounded-4 overflow-hidden shadow-soft">
+          <img src="assets/images/about modalux.png" alt="About ModaLux" class="w-100">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="container-main section-gap">
+    <div class="row gy-4">
+      <div class="col-md-4">
+        <div class="glass-card p-4 shadow-soft text-center">
+          <div class="icon-box mb-3"><i class="bi bi-star-fill"></i></div>
+          <h5>Premium Quality</h5>
+          <p class="text-muted">Only the finest fabrics and designs are selected for each collection.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="glass-card p-4 shadow-soft text-center">
+          <div class="icon-box mb-3"><i class="bi bi-lightning-fill"></i></div>
+          <h5>Fast Shipping</h5>
+          <p class="text-muted">Reliable delivery with every order, ensuring a premium unboxing experience.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="glass-card p-4 shadow-soft text-center">
+          <div class="icon-box mb-3"><i class="bi bi-shield-lock-fill"></i></div>
+          <h5>Secure Payment</h5>
+          <p class="text-muted">Safe checkout flow with trusted payment methods and secure processing.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="container-main section-gap">
+    <div class="row align-items-center gy-4">
+      <div class="col-lg-5">
+        <img src="assets/images/team.png" alt="Team" class="rounded-4 w-100 shadow-soft">
+      </div>
+      <div class="col-lg-7">
+        <h3>Designed for style seekers who value premium aesthetics.</h3>
+        <p class="text-muted">ModaLux was built to provide an elevated fashion destination, combining effortless navigation, inspiring product stories, and smooth interactions for a standout portfolio experience.</p>
+        <div class="row g-3 mt-4">
+          <div class="col-md-6">
+            <div class="glass-card p-4">
+              <h4>02</h4>
+              <p class="text-muted mb-0">Collections launched</p>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="glass-card p-4">
+              <h4>98%</h4>
+              <p class="text-muted mb-0">Customer satisfaction</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer container-main">
+    <div class="row gy-4">
+      <div class="col-md-4">
+        <h5>MODALUX</h5>
+        <p class="text-muted">A premium shopping destination built for fashion portfolios.</p>
+      </div>
+      <div class="col-md-2">
+        <h6>Explore</h6>
+        <ul class="list-unstyled">
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-md-3">
+        <h6>Support</h6>
+        <ul class="list-unstyled">
+          <li><a href="#">Shipping</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="col-md-3">
+        <h6>Contact</h6>
+        <p class="text-muted mb-1">support@modalux.com</p>
+        <p class="text-muted">+91 98765 43210</p>
+      </div>
+    </div>
+    <div class="border-top mt-4 pt-4 text-center text-muted">© 2026 ModaLux. Crafted for premium fashion storytelling.</div>
+  </footer>
+
+  <button id="scrollTop"><i class="bi bi-arrow-up"></i></button>
+  <div id="toastContainer" class="position-fixed bottom-0 end-0 p-3" style="z-index: 1100;"></div>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="jquery/custom.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/wishlist.js"></script>
+  <script src="js/validation.js"></script>
+</body>
+</html>

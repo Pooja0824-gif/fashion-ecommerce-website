@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop | ModaLux</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.4/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <div id="loadingScreen" class="loading-screen">
+    <div class="spinner-border text-dark" role="status"><span class="visually-hidden">Loading...</span></div>
+  </div>
+
+  <nav class="navbar navbar-expand-xl navbar-light sticky-top py-3 px-3 px-lg-5">
+    <div class="container-fluid container-main">
+      <a class="navbar-brand" href="index.html">MODALUX</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarContent">
+        <ul class="navbar-nav ms-auto mb-2 mb-xl-0 align-items-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="shop.html">Shop</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+          <li class="nav-item"><a class="nav-link" href="wishlist.html"><i class="bi bi-heart"></i> <span id="wishlistCount">0</span></a></li>
+          <li class="nav-item"><a class="nav-link" href="cart.html"><i class="bi bi-bag"></i> <span id="cartCount">0</span></a></li>
+          <li class="nav-item ms-3">
+            <button id="themeToggle" class="btn btn-outline-dark btn-sm"><i class="bi bi-moon-stars-fill"></i></button>
+          </li>
+          <li class="nav-item ms-2"><a class="btn btn-dark btn-sm" href="login.html">Sign In</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="container-main section-gap">
+    <div class="row align-items-center mb-4">
+      <div class="col-lg-7">
+        <span class="text-uppercase text-muted small">Shop Premium</span>
+        <h2 class="section-title mt-2">Refined fashion essentials designed for every season.</h2>
+      </div>
+      <div class="col-lg-5 text-lg-end mt-3 mt-lg-0">
+        <a href="product.html" class="btn btn-outline-dark">View Product</a>
+      </div>
+    </div>
+
+    <div class="row g-4 mb-5">
+      <div class="col-lg-3">
+        <div class="glass-card p-4">
+          <h5>Filter By</h5>
+          <div class="mb-3 mt-4">
+            <label class="form-label">Search</label>
+            <input type="search" id="productSearch" class="form-control" placeholder="Search products...">
+          </div>
+          <div class="mb-4">
+            <label class="form-label">Category</label>
+            <div class="d-flex flex-wrap gap-2">
+              <button class="btn btn-sm category-filter active" type="button" data-category="all">All</button>
+              <button class="btn btn-sm category-filter" type="button" data-category="men">Men</button>
+              <button class="btn btn-sm category-filter" type="button" data-category="women">Women</button>
+              <button class="btn btn-sm category-filter" type="button" data-category="accessories">Accessories</button>
+            </div>
+          </div>
+          <div>
+            <label class="form-label">Max Price <span id="priceValue">₹3500</span></label>
+            <input id="priceRange" type="range" class="form-range" min="1000" max="4500" step="100" value="3500">
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-9">
+        <div class="row g-4" id="productGrid">
+          <div class="col-md-6 col-xl-4">
+            <div class="product-card glass-card" data-category="men" data-price="3099" data-name="Monochrome Coat" data-product='{"id":"P04","title":"Monochrome Coat","category":"Men","price":3099,"priceText":"₹3099","image":"https://source.unsplash.com/900x900/?grey-coat,mens-fashion,tailored&fm=png","description":"A premium coat with structured tailoring and clean modern lines."}'>
+              <div class="product-image p-4"><img src="assets/images/monochrome coat.png" alt="Monochrome Coat"></div>
+              <div class="card-body">
+                <span class="badge-soft">New</span>
+                <h5 class="mt-3 mb-2">Monochrome Coat</h5>
+                <p class="text-muted mb-3">Luxury outer layer with minimal details.</p>
+                <div class="d-flex justify-content-between align-items-center">
+                  <strong>₹3099</strong>
+                  <div class="d-flex gap-2">
+                    <button class="btn btn-outline-dark btn-sm add-to-cart">Add</button>
+                    <button class="btn btn-dark btn-sm btn-quick-view" data-bs-toggle="modal" data-bs-target="#quickViewModal">Quick</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-xl-4">
+            <div class="product-card glass-card" data-category="women" data-price="2199" data-name="Silk Wrap Top" data-product='{"id":"P05","title":"Silk Wrap Top","category":"Women","price":2199,"priceText":"₹2199","image":"https://source.unsplash.com/900x900/?wrap-top,silk,womens-fashion&fm=png","description":"A draped silk top with polished finish and elegant silhouette."}'>
+              <div class="product-image p-4"><img src="assets/images/silk wrap top.png" alt="Silk Wrap Top"></div>
+              <div class="card-body">
+                <span class="badge-soft">Trend</span>
+                <h5 class="mt-3 mb-2">Silk Wrap Top</h5>
+                <p class="text-muted mb-3">Soft silk for elevated everyday style.</p>
+                <div class="d-flex justify-content-between align-items-center">
+                  <strong>₹2199</strong>
+                  <div class="d-flex gap-2">
+                    <button class="btn btn-outline-dark btn-sm add-to-cart">Add</button>
+                    <button class="btn btn-dark btn-sm btn-quick-view" data-bs-toggle="modal" data-bs-target="#quickViewModal">Quick</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-xl-4">
+            <div class="product-card glass-card" data-category="men" data-price="1799" data-name="Luxury Tee" data-product='{"id":"P06","title":"Luxury Tee","category":"Men","price":1799,"priceText":"₹1799","image":"https://source.unsplash.com/900x900/?premium-tshirt,cotton,mens&fm=png","description":"Premium cotton tee cut for a refined fit and subtle luxury."}'>
+              <div class="product-image p-4"><img src="assets/images/luxury tee.png" alt="Luxury Tee"></div>
+              <div class="card-body">
+                <span class="badge-soft">Classic</span>
+                <h5 class="mt-3 mb-2">Luxury Tee</h5>
+                <p class="text-muted mb-3">Premium cotton with clean finish.</p>
+                <div class="d-flex justify-content-between align-items-center">
+                  <strong>₹1799</strong>
+                  <div class="d-flex gap-2">
+                    <button class="btn btn-outline-dark btn-sm add-to-cart">Add</button>
+                    <button class="btn btn-dark btn-sm btn-quick-view" data-bs-toggle="modal" data-bs-target="#quickViewModal">Quick</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-xl-4">
+            <div class="product-card glass-card" data-category="accessories" data-price="1599" data-name="Minimalist Sunglasses" data-product='{"id":"P07","title":"Minimalist Sunglasses","category":"Accessories","price":1599,"priceText":"₹1599","image":"https://source.unsplash.com/900x900/?designer-sunglasses,eyewear,fashion&fm=png","description":"Sleek sunglasses with premium lenses and modern frame."}'>
+              <div class="product-image p-4"><img src="assets/images/minimalist sunglasses.png" alt="Minimalist Sunglasses"></div>
+              <div class="card-body">
+                <span class="badge-soft">Accessories</span>
+                <h5 class="mt-3 mb-2">Minimalist Sunglasses</h5>
+                <p class="text-muted mb-3">Bold styling in a refined silhouette.</p>
+                <div class="d-flex justify-content-between align-items-center">
+                  <strong>₹1599</strong>
+                  <div class="d-flex gap-2">
+                    <button class="btn btn-outline-dark btn-sm add-to-cart">Add</button>
+                    <button class="btn btn-dark btn-sm btn-quick-view" data-bs-toggle="modal" data-bs-target="#quickViewModal">Quick</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-xl-4">
+            <div class="product-card glass-card" data-category="women" data-price="2499" data-name="Tailored Pants" data-product='{"id":"P08","title":"Tailored Pants","category":"Women","price":2499,"priceText":"₹2499","image":"https://source.unsplash.com/900x900/?formal-pants,trousers,womens&fm=png","description":"Crisp tailoring with elegant drape for everyday comfort."}'>
+              <div class="product-image p-4"><img src="assets/images/tailored pants.png" alt="Tailored Pants"></div>
+              <div class="card-body">
+                <span class="badge-soft">Essentials</span>
+                <h5 class="mt-3 mb-2">Tailored Pants</h5>
+                <p class="text-muted mb-3">Modern fit with luxurious feel.</p>
+                <div class="d-flex justify-content-between align-items-center">
+                  <strong>₹2499</strong>
+                  <div class="d-flex gap-2">
+                    <button class="btn btn-outline-dark btn-sm add-to-cart">Add</button>
+                    <button class="btn btn-dark btn-sm btn-quick-view" data-bs-toggle="modal" data-bs-target="#quickViewModal">Quick</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-xl-4">
+            <div class="product-card glass-card" data-category="men" data-price="2799" data-name="Tailored Blazer" data-product='{"id":"P09","title":"Tailored Blazer","category":"Men","price":2799,"priceText":"₹2799","image":"https://source.unsplash.com/900x900/?suit-jacket,blazer,formal&fm=png","description":"A sharp blazer with premium wool blend and structured silhouette."}'>
+              <div class="product-image p-4"><img src="assets/images/tailored blazers.png" alt="Tailored Blazer"></div>
+              <div class="card-body">
+                <span class="badge-soft">Formal</span>
+                <h5 class="mt-3 mb-2">Tailored Blazer</h5>
+                <p class="text-muted mb-3">Refined design for special occasions.</p>
+                <div class="d-flex justify-content-between align-items-center">
+                  <strong>₹2799</strong>
+                  <div class="d-flex gap-2">
+                    <button class="btn btn-outline-dark btn-sm add-to-cart">Add</button>
+                    <button class="btn btn-dark btn-sm btn-quick-view" data-bs-toggle="modal" data-bs-target="#quickViewModal">Quick</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-xl-4">
+            <div class="product-card glass-card" data-category="accessories" data-price="999" data-name="Everyday Wallet" data-product='{"id":"P10","title":"Everyday Wallet","category":"Accessories","price":999,"priceText":"₹999","image":"https://source.unsplash.com/900x900/?leather-wallet,accessory,mens&fm=png","description":"Compact leather wallet with premium details and smooth finish."}'>
+              <div class="product-image p-4"><img src="assets/images/everyday wallet.png" alt="Everyday Wallet"></div>
+              <div class="card-body">
+                <span class="badge-soft">Daily</span>
+                <h5 class="mt-3 mb-2">Everyday Wallet</h5>
+                <p class="text-muted mb-3">Sleek carry for essential cards and cash.</p>
+                <div class="d-flex justify-content-between align-items-center">
+                  <strong>₹999</strong>
+                  <div class="d-flex gap-2">
+                    <button class="btn btn-outline-dark btn-sm add-to-cart">Add</button>
+                    <button class="btn btn-dark btn-sm btn-quick-view" data-bs-toggle="modal" data-bs-target="#quickViewModal">Quick</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="container-main section-gap">
+    <div class="row justify-content-center text-center">
+      <div class="col-lg-8">
+        <h2 class="section-title">Why ModaLux?</h2>
+        <p class="section-subtitle">Premium craftsmanship, thoughtful design, and an effortless shopping experience make every purchase memorable.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer container-main">
+    <div class="row gy-4">
+      <div class="col-md-4">
+        <h5>MODALUX</h5>
+        <p class="text-muted">Delivering premium fashion with an elegant aesthetic and modern experience.</p>
+      </div>
+      <div class="col-md-2">
+        <h6>Explore</h6>
+        <ul class="list-unstyled">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-md-3">
+        <h6>Help</h6>
+        <ul class="list-unstyled">
+          <li><a href="#">Shipping</a></li>
+          <li><a href="#">Returns</a></li>
+          <li><a href="#">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="col-md-3">
+        <h6>Contact</h6>
+        <p class="text-muted mb-1">support@modalux.com</p>
+        <p class="text-muted">+91 98765 43210</p>
+      </div>
+    </div>
+    <div class="border-top mt-4 pt-4 text-center text-muted">© 2026 ModaLux. Premium fashion for every wardrobe.</div>
+  </footer>
+
+  <button id="scrollTop"><i class="bi bi-arrow-up"></i></button>
+  <div id="toastContainer" class="position-fixed bottom-0 end-0 p-3" style="z-index: 1100;"></div>
+
+  <div class="modal fade" id="quickViewModal" tabindex="-1" aria-labelledby="quickViewLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content p-4">
+        <div class="modal-header border-0">
+          <h5 class="modal-title" id="quickViewLabel">Product Quick View</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row gy-4">
+            <div class="col-md-6">
+              <img id="quickViewImage" src="assets/images/quick view.png" alt="Quick view" class="img-fluid rounded-4">
+            </div>
+            <div class="col-md-6">
+              <p class="badge-soft mb-3" id="quickViewCategory">Category</p>
+              <h4 id="quickViewLabel">Product Title</h4>
+              <h5 class="text-dark mt-3" id="quickViewPrice">₹0</h5>
+              <p class="text-muted mt-4" id="quickViewDesc">Product description</p>
+              <div class="d-flex gap-3 mt-4">
+                <button id="quickViewBtn" type="button" class="btn btn-dark">Add to Cart</button>
+                <button type="button" class="btn btn-outline-dark" data-bs-dismiss="modal">Close</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="jquery/custom.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/wishlist.js"></script>
+  <script src="js/validation.js"></script>
+</body>
+</html>
